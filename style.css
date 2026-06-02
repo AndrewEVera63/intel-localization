@@ -235,36 +235,33 @@ header p {
 /* DESCRIPTION PANEL */
 .timeline div p {
   position: absolute;
-
-  bottom: -100%;
+  top: 0;
   left: 0;
+  right: 0;
+  bottom: 0;
 
-  width: 100%;
-  height: 100%;
+  margin: 0;
 
   background: rgba(11, 92, 171, 0.96);
-
   color: white;
 
-  padding: 65px 22px 22px;
-
-  line-height: 1.7;
-
-  font-size: 1rem;
-
-  font-weight: 500;
-
-  z-index: 3;
-
-  transition: bottom 0.45s ease;
+  padding: 25px;
 
   display: flex;
+  justify-content: center;
   align-items: center;
+
+  text-align: center;
+
+  z-index: 5;
+
+  transform: translateY(100%);
+  transition: transform 0.45s ease;
 }
 
 /* REVEAL DESCRIPTION */
 .timeline div:hover p {
-  bottom: 0;
+  transform: translateY(0);
 }
 
 /* MOVE TITLE */
@@ -384,7 +381,7 @@ body > p {
     display: none !important;
   }
 
-  section {
+  .timeline {
     flex-direction: column;
 
     overflow-x: visible;
@@ -399,9 +396,9 @@ body > p {
     align-items: center;
   }
 
-  section div {
+  .timeline div {
 
-    width: 90%;
+    width: 100%;
     max-width: 500px;
 
     flex: none;
@@ -447,7 +444,7 @@ body > p {
     display: none !important;
   }
 
-  section {
+  .timeline {
     flex-direction: column;
 
     overflow-x: visible;
@@ -460,9 +457,9 @@ body > p {
     align-items: center;
   }
 
-  section div {
+  .timeline div {
 
-    width: 90%;
+    width: 100%;
     max-width: 420px;
 
     flex: none;
