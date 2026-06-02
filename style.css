@@ -11,9 +11,25 @@ body {
   background: #e5e5e5;
   color: #1f2937;
 
-  overflow: hidden;
+  overflow-x: hidden;
+  overflow-y: auto;
 
-  height: 100vh;
+  min-height: 100vh;
+}
+
+/* FOOTER */
+.intel-footer {
+  background-color: #0b5cab;
+}
+
+.intel-footer a {
+  color: white;
+  text-decoration: none;
+  transition: opacity 0.3s ease;
+}
+
+.intel-footer a:hover {
+  opacity: 0.8;
 }
 
 /* HERO SECTION */
@@ -64,9 +80,12 @@ header p {
 
   color: #eaf6ff;
 }
+.btn-outline-primary {
+  min-width: 140px;
+}
 
 /* TIMELINE SECTION */
-section {
+.timeline {
   display: flex;
   gap: 1rem;
 
@@ -92,26 +111,26 @@ section {
   scrollbar-width: thin;
 }
 /* SHOW SCROLLBAR ON HOVER */
-section:hover {
+.timeline:hover {
   overflow-x: auto;
 }
 
 /* SCROLLBAR */
-section::-webkit-scrollbar {
+.timeline::-webkit-scrollbar {
   height: 8px;
 }
 
-section::-webkit-scrollbar-track {
+.timeline::-webkit-scrollbar-track {
   background: #d1d5db;
 }
 
-section::-webkit-scrollbar-thumb {
+.timeline::-webkit-scrollbar-thumb {
   background: #0b5cab;
   border-radius: 10px;
 }
 
 /* TIMELINE CARD */
-section div {
+.timeline div {
 
   /* SHOW ONLY 4 CARDS AT A TIME */
   flex: 0 0 calc((100% - 3rem) / 4);
@@ -138,7 +157,7 @@ section div {
 }
 
 /* CARD HOVER */
-section div:hover {
+.timeline div:hover {
   transform: translateY(-6px);
 
   box-shadow:
@@ -147,7 +166,7 @@ section div:hover {
 }
 
 /* CARD IMAGE */
-section div img {
+.timeline div img {
   width: 100%;
   height: 100%;
 
@@ -159,12 +178,12 @@ section div img {
 }
 
 /* IMAGE ZOOM */
-section div:hover img {
+.timeline div:hover img {
   transform: scale(1.05);
 }
 
 /* DARK OVERLAY */
-section div::before {
+.timeline div::before {
   content: "";
 
   position: absolute;
@@ -180,7 +199,7 @@ section div::before {
 }
 
 /* YEAR */
-section div h2 {
+.timeline div h2 {
   position: absolute;
 
   top: 15px;
@@ -197,7 +216,7 @@ section div h2 {
 }
 
 /* TITLE */
-section div h3 {
+.timeline div h3 {
   position: absolute;
 
   bottom: 30px;
@@ -214,7 +233,7 @@ section div h3 {
 }
 
 /* DESCRIPTION PANEL */
-section div p {
+.timeline div p {
   position: absolute;
 
   bottom: -100%;
@@ -244,12 +263,12 @@ section div p {
 }
 
 /* REVEAL DESCRIPTION */
-section div:hover p {
+.timeline div:hover p {
   bottom: 0;
 }
 
 /* MOVE TITLE */
-section div:hover h3 {
+.timeline div:hover h3 {
   transform: translateY(-10px);
 }
 
@@ -328,6 +347,25 @@ body > p {
 
   margin: 0;
 }
+
+/* SUSTAINABILITY CARDS */
+
+.card {
+  border-radius: 12px;
+}
+
+.learn-btn {
+  width: 150px;
+  margin: 0 auto;
+}
+
+.card-body {
+  min-height: 260px;
+}
+
+
+
+
 
 /* TABLET */
 @media (max-width: 1024px) {
